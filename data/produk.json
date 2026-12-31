@@ -5,7 +5,7 @@
     "harga": "Rp 45.000",
     "kategori": "Aksesoris",
     "foto": "assets/cincin-rustic.jpg",
-    "link": "https://shope.ee/CONTOH_LINK_1",
+    "link": "https://shope.ee/CONTOH_LINK_1"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "harga": "Rp 58.000",
     "kategori": "Aksesoris",
     "foto": "assets/cincin-akrilik.jpg",
-    "link": "https://shope.ee/CONTOH_LINK_2",
+    "link": "https://shope.ee/CONTOH_LINK_2"
   },
   {
     "id": 1,
@@ -21,6 +21,6 @@
     "harga": "Rp 74.901",
     "kategori": "Souvenir",
     "foto": "assets/Centong.webp",
-    "link": "https://s.shopee.co.id/6VQdlwzG4m",
+    "link": "https://s.shopee.co.id/6VQdlwzG4m"
   }
 ]
