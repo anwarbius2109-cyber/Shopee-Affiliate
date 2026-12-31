@@ -42,8 +42,7 @@ function tampilkanProduk() {
           <h2 class="card-title">${item.nama}</h2>
           <p class="card-price">${item.harga}</p>
           <div class="card-actions">
-            <a href="${item.preview}" target="_blank" rel="noopener noreferrer" class="btn-preview">Preview</a>
-            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="btn-beli">Cek Harga</a>
+            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="btn-beli">Cek di Shopee</a>
           </div>
         </div>
       </article>
