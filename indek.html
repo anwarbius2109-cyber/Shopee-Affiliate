@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekomendasi Pilihan Shopee</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1>Rekomendasi Pilihan</h1>
+      <p>Kumpulan produk estetik & terpercaya di Shopee</p>
+      
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari produk..." />
+      </div>
+
+      <div class="filters" id="filterButtons">
+        <button class="filter-btn active" data-kategori="Semua">Semua</button>
+        <button class="filter-btn" data-kategori="Aksesoris">Aksesoris</button>
+        <button class="filter-btn" data-kategori="Perlengkapan">Perlengkapan</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="produkGrid" class="produk-grid">
+      <!-- Data produk dari JSON akan dimuat di sini -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Rekomendasi Pilihan. Tautan mengandung link afiliasi Shopee.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
