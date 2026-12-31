@@ -1,12 +1,11 @@
 [
   {
-    "id": 1,
+    "id": 3,
     "nama": "Kotak Cincin Kayu Rustic Premium",
     "harga": "Rp 45.000",
     "kategori": "Aksesoris",
     "foto": "assets/cincin-rustic.jpg",
     "link": "https://shope.ee/CONTOH_LINK_1",
-    "preview": "https://shope.ee/CONTOH_LINK_1"
   },
   {
     "id": 2,
@@ -15,15 +14,13 @@
     "kategori": "Aksesoris",
     "foto": "assets/cincin-akrilik.jpg",
     "link": "https://shope.ee/CONTOH_LINK_2",
-    "preview": "https://shope.ee/CONTOH_LINK_2"
   },
   {
-    "id": 3,
+    "id": 1,
     "nama": "Amplop Undangan Kertas Kraft Vintage (Isi 50)",
     "harga": "Rp 32.000",
     "kategori": "Perlengkapan",
     "foto": "assets/amplop-kraft.jpg",
     "link": "https://shope.ee/CONTOH_LINK_3",
-    "preview": "https://shope.ee/CONTOH_LINK_3"
   }
 ]
